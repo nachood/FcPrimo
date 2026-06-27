@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hook de cumpleaños</title>
+    <link rel="icon" type="image/jpeg" href="images.jfif" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Oxanium:wght@400;600;700&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" id="app">
+      <section class="intro screen is-active" id="introScreen">
+        <div class="lantern-beam"></div>
+        <div class="intro-copy">
+          <p class="eyebrow">Thresh birthday hook</p>
+          <h1>Captura las almas</h1>
+          <p class="intro-text">10 objetivo, 10 hooks, anda calentando.</p>
+          <button class="primary-action" id="startBtn" type="button">Empezar</button>
+        </div>
+        <img class="intro-thresh" src="tresh.png" alt="Thresh" />
+      </section>
+
+      <section class="game screen" id="gameScreen" aria-label="Minijuego de cadenas">
+        <canvas class="hook-canvas" id="hookCanvas"></canvas>
+
+        <header class="hud">
+          <div class="hud-left">
+            <div class="counter" id="counter">ALMAS 0/10</div>
+            <button class="replay-letter" id="replayLetterBtn" type="button" hidden>Ver carta de nuevo</button>
+          </div>
+          <div class="hint" id="hint">Apunta y tira el hook</div>
+        </header>
+
+        <div class="memory-field" id="memoryField" aria-label="Recuerdos desbloqueados"></div>
+        <div class="arena" id="arena">
+          <button class="soul" id="soul" type="button" aria-label="Alma"></button>
+        </div>
+
+        <img class="thresh" id="thresh" src="tresh.png" alt="Thresh" />
+      </section>
+
+      <section class="final screen" id="finalScreen">
+        <div class="final-dark"></div>
+        <div class="final-lantern"></div>
+        <div class="final-panel" id="finalPanel">
+          <p class="gg">GG NO LEO PLATINO PARA ABAJO</p>
+          <button class="primary-action" id="letterBtn" type="button">Ver carta</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="viewer" id="viewer" aria-hidden="true">
+      <button class="viewer-close" id="viewerClose" type="button" aria-label="Cerrar">X</button>
+      <div class="viewer-card" id="viewerCard"></div>
+    </div>
+
+    <div class="letter" id="letter" aria-hidden="true">
+      <button class="viewer-close" id="letterClose" type="button" aria-label="Cerrar">X</button>
+      <article class="letter-card">
+        <img src="fotojuntos.png" alt="Foto juntos de chicos" />
+        <div class="letter-copy">
+          <h2>Feliz cumpleaños, primano</h2>
+          <p>
+            Querido primano, feliz cumpleaños. Te dedico esta carta de corazón, así como esa vez que me habías
+            mandado la tuya cuando estaba en Ushuaia. No me olvido más de ese gesto, hasta la tengo guardada.
+          </p>
+          <p>
+            Gracias por las mil veces que me apoyaste con mis cosas: el stream, momentos de juegos, consejos,
+            etc. Sos muy buena persona, se te valora un montón. Te amo (no homo).
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
